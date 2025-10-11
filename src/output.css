@@ -13,23 +13,13 @@
     --color-amber-200: oklch(92.4% 0.12 95.746);
     --color-amber-500: oklch(76.9% 0.188 70.08);
     --color-amber-600: oklch(66.6% 0.179 58.318);
-    --color-amber-700: oklch(55.5% 0.163 48.998);
     --color-emerald-600: oklch(59.6% 0.145 163.225);
-    --color-emerald-700: oklch(50.8% 0.118 165.612);
     --color-emerald-800: oklch(43.2% 0.095 166.913);
     --color-blue-950: oklch(28.2% 0.091 267.935);
-    --color-fuchsia-100: oklch(95.2% 0.037 318.852);
-    --color-black: #000;
     --spacing: 0.25rem;
-    --container-3xl: 48rem;
-    --text-base: 1rem;
-    --text-base--line-height: calc(1.5 / 1);
     --text-2xl: 1.5rem;
     --text-2xl--line-height: calc(2 / 1.5);
-    --text-3xl: 1.875rem;
-    --text-3xl--line-height: calc(2.25 / 1.875);
     --font-weight-bold: 700;
-    --tracking-normal: 0em;
     --radius-sm: 0.25rem;
     --radius-2xl: 1rem;
     --default-font-family: var(--font-sans);
@@ -185,41 +175,14 @@
   }
 }
 @layer utilities {
-  .col-span-1 {
-    grid-column: span 1 / span 1;
-  }
   .m-15 {
     margin: calc(var(--spacing) * 15);
-  }
-  .mb-10 {
-    margin-bottom: calc(var(--spacing) * 10);
-  }
-  .grid {
-    display: grid;
   }
   .hidden {
     display: none;
   }
-  .table {
-    display: table;
-  }
-  .border-collapse {
-    border-collapse: collapse;
-  }
-  .resize {
-    resize: both;
-  }
-  .grid-cols-1 {
-    grid-template-columns: repeat(1, minmax(0, 1fr));
-  }
-  .gap-5 {
-    gap: calc(var(--spacing) * 5);
-  }
   .rounded-full {
     border-radius: calc(infinity * 1px);
-  }
-  .rounded-sm {
-    border-radius: var(--radius-sm);
   }
   .border {
     border-style: var(--tw-border-style);
@@ -228,17 +191,11 @@
   .bg-amber-100 {
     background-color: var(--color-amber-100);
   }
-  .bg-amber-200 {
-    background-color: var(--color-amber-200);
-  }
   .bg-emerald-600 {
     background-color: var(--color-emerald-600);
   }
   .bg-orange-200 {
     background-color: var(--color-orange-200);
-  }
-  .p-5 {
-    padding: calc(var(--spacing) * 5);
   }
   .p-10 {
     padding: calc(var(--spacing) * 10);
@@ -275,35 +232,12 @@
   .text-blue-950 {
     color: var(--color-blue-950);
   }
-  .text-emerald-700 {
-    color: var(--color-emerald-700);
-  }
-  .text-emerald-800 {
-    color: var(--color-emerald-800);
-  }
   .italic {
     font-style: italic;
-  }
-  .underline {
-    text-decoration-line: underline;
-  }
-  .outline {
-    outline-style: var(--tw-outline-style);
-    outline-width: 1px;
-  }
-  .sm\:grid-cols-1 {
-    @media (width >= 40rem) {
-      grid-template-columns: repeat(1, minmax(0, 1fr));
-    }
   }
   .md\:m-10 {
     @media (width >= 48rem) {
       margin: calc(var(--spacing) * 10);
-    }
-  }
-  .md\:grid-cols-3 {
-    @media (width >= 48rem) {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
     }
   }
   .md\:rounded-2xl {
@@ -327,16 +261,151 @@
       display: flex;
     }
   }
-  .lg\:grid-cols-4 {
-    @media (width >= 64rem) {
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-    }
-  }
   .lg\:gap-5 {
     @media (width >= 64rem) {
       gap: calc(var(--spacing) * 5);
     }
   }
+}
+.place {
+  margin-bottom: calc(var(--spacing) * 10);
+  text-align: center;
+  --tw-font-weight: var(--font-weight-bold);
+  font-weight: var(--font-weight-bold);
+}
+.article {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: calc(var(--spacing) * 5);
+  @media (width >= 40rem) {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+  }
+  @media (width >= 48rem) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  @media (width >= 64rem) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+.princesa {
+  grid-column: span 1 / span 1;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-amber-200);
+  padding: calc(var(--spacing) * 5);
+  text-align: center;
+  --tw-font-weight: var(--font-weight-bold);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-emerald-800);
+}
+.boracay {
+  grid-column: span 1 / span 1;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-amber-200);
+  padding: calc(var(--spacing) * 5);
+  text-align: center;
+  --tw-font-weight: var(--font-weight-bold);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-emerald-800);
+}
+.baguio {
+  grid-column: span 1 / span 1;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-amber-200);
+  padding: calc(var(--spacing) * 5);
+  text-align: center;
+  --tw-font-weight: var(--font-weight-bold);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-emerald-800);
+}
+.kingdom {
+  grid-column: span 1 / span 1;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-amber-200);
+  padding: calc(var(--spacing) * 5);
+  text-align: center;
+  --tw-font-weight: var(--font-weight-bold);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-emerald-800);
+}
+.disney {
+  grid-column: span 1 / span 1;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-amber-200);
+  padding: calc(var(--spacing) * 5);
+  text-align: center;
+  --tw-font-weight: var(--font-weight-bold);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-emerald-800);
+}
+.way {
+  grid-column: span 1 / span 1;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-amber-200);
+  padding: calc(var(--spacing) * 5);
+  text-align: center;
+  --tw-font-weight: var(--font-weight-bold);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-emerald-800);
+}
+.surgao {
+  grid-column: span 1 / span 1;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-amber-200);
+  padding: calc(var(--spacing) * 5);
+  text-align: center;
+  --tw-font-weight: var(--font-weight-bold);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-emerald-800);
+}
+.south {
+  grid-column: span 1 / span 1;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-amber-200);
+  padding: calc(var(--spacing) * 5);
+  text-align: center;
+  --tw-font-weight: var(--font-weight-bold);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-emerald-800);
+}
+.japan {
+  grid-column: span 1 / span 1;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-amber-200);
+  padding: calc(var(--spacing) * 5);
+  text-align: center;
+  --tw-font-weight: var(--font-weight-bold);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-emerald-800);
+}
+.land {
+  grid-column: span 1 / span 1;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-amber-200);
+  padding: calc(var(--spacing) * 5);
+  text-align: center;
+  --tw-font-weight: var(--font-weight-bold);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-emerald-800);
+}
+.paris {
+  grid-column: span 1 / span 1;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-amber-200);
+  padding: calc(var(--spacing) * 5);
+  text-align: center;
+  --tw-font-weight: var(--font-weight-bold);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-emerald-800);
+}
+.canada {
+  grid-column: span 1 / span 1;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-amber-200);
+  padding: calc(var(--spacing) * 5);
+  text-align: center;
+  --tw-font-weight: var(--font-weight-bold);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-emerald-800);
 }
 @property --tw-border-style {
   syntax: "*";
@@ -346,11 +415,6 @@
 @property --tw-font-weight {
   syntax: "*";
   inherits: false;
-}
-@property --tw-outline-style {
-  syntax: "*";
-  inherits: false;
-  initial-value: solid;
 }
 @property --tw-shadow {
   syntax: "*";
@@ -422,7 +486,6 @@
     *, ::before, ::after, ::backdrop {
       --tw-border-style: solid;
       --tw-font-weight: initial;
-      --tw-outline-style: solid;
       --tw-shadow: 0 0 #0000;
       --tw-shadow-color: initial;
       --tw-shadow-alpha: 100%;

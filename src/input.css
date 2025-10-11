@@ -1,2 +1,59 @@
 @import "tailwindcss";
 
+.place {
+    @apply mb-10 font-bold text-center;
+}
+
+.article {
+    @apply grid grid-cols-1  sm:grid-cols-1 gap-5 md:grid-cols-3 lg:grid-cols-4;
+}
+
+.princesa {
+    @apply col-span-1 bg-amber-200 text-emerald-800 font-bold p-5 rounded-sm text-center;
+}
+
+.boracay {
+    @apply col-span-1 bg-amber-200 text-emerald-800 font-bold p-5 rounded-sm text-center;
+}
+
+.baguio {
+    @apply col-span-1 bg-amber-200 text-emerald-800 font-bold p-5 rounded-sm text-center;
+}
+
+.kingdom {
+    @apply col-span-1 bg-amber-200 text-emerald-800 font-bold p-5 rounded-sm text-center
+}
+
+.disney {
+    @apply col-span-1 bg-amber-200 text-emerald-800 font-bold p-5 rounded-sm text-center;
+}
+
+.way {
+    @apply col-span-1 bg-amber-200 text-emerald-800 font-bold p-5 rounded-sm text-center;
+}
+
+.surgao {
+    @apply col-span-1 bg-amber-200 text-emerald-800 font-bold p-5 rounded-sm text-center;
+}
+
+.south {
+    @apply col-span-1 bg-amber-200 text-emerald-800 font-bold p-5 rounded-sm text-center;
+}
+
+.japan {
+    @apply col-span-1 bg-amber-200 text-emerald-800 font-bold p-5 rounded-sm text-center;
+}
+
+.land {
+    @apply col-span-1 bg-amber-200 text-emerald-800 font-bold p-5 rounded-sm text-center;
+}
+
+.paris {
+    @apply col-span-1 bg-amber-200 text-emerald-800 font-bold p-5 rounded-sm text-center;
+}
+
+.canada {
+    @apply col-span-1 bg-amber-200 text-emerald-800 font-bold p-5 rounded-sm text-center;
+}
+
+
